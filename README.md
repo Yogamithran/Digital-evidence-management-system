@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Sentinel – Digital Evidence Management System (DEMS)
 
 A professional Digital Evidence Management System designed to support digital forensic investigations, evidence management, investigator assignments, and chain-of-custody tracking.
@@ -94,3 +95,7 @@ Open the local URL displayed in the terminal.
 ## Project Goal
 
 To build a centralized digital evidence management platform that supports investigation workflows, evidence integrity, secure evidence handling and reliable chain-of-custody tracking.
+=======
+# Digital-evidence-management-system
+A secure web-based platform for managing digital forensic evidence, investigation cases, and chain of custody records
+>>>>>>> c9d3b0a1f6a1f152579273887c5cf3308ee942e9
